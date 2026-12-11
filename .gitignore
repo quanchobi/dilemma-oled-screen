@@ -1,0 +1,10 @@
+# Build/verification scripts and their inputs
+*.py
+__pycache__/
+.venv/
+ref/
+upstream/
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
