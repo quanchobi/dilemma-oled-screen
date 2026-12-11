@@ -33,6 +33,8 @@ It takes the place of the stock cover over the display area.
 | `Dilemma_OLED_Bezel.stl` / `.step`  | Bezel                                                                                                                                                                                 |
 | `Dilemma_OLED_Insert.stl` / `.step` | Insert                                                                                                                                                                                |
 | `Dilemma_OLED_exploded.png`         | Exploded render                                                                                                                                                                       |
+| `Dilemma_OLED_installed.jpg`        | Photo of the printed parts installed on the keyboard                                                                                                                                  |
+| `LICENCE.md`                        | CERN-OHL-S v2 licence text                                                                                                                                                            |
 
 ## Tuning
 
@@ -50,3 +52,12 @@ vendor drawing. Check them against your own module before printing.
 ## Credits
 
 Case and PCB geometry come from the [Dilemma](https://github.com/Bastardkb/dilemma) repository by Bastard Keyboards.
+
+## Licence
+
+This design is licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal](LICENCE.md)
+(CERN-OHL-S v2), the same licence as the upstream Dilemma hardware.
+
+## Picture
+
+![The bezel installed on the left half, showing the OLED](Dilemma_OLED_installed.jpg)
